@@ -1,6 +1,13 @@
 # Driver & BIOS Manager
 
-PowerShell automation for driver and BIOS packages with Configuration Manager (SCCM). HP is implemented. Dell is prepared but disabled.
+PowerShell automation for driver and BIOS packages with Configuration Manager (SCCM).
+
+| Vendor | Status |
+|---|---|
+| HP | Implemented and used in production |
+| Dell | Implemented, disabled by default, not tested yet |
+
+Intune is not supported yet.
 
 ## What it does
 
@@ -26,3 +33,7 @@ Edit `Config/BuildConfig.json`. All values in the file are examples: site server
 ```
 
 Start with `-WhatIf`. It reads HP and ConfigMgr data and writes only local logs.
+
+## Credits
+
+The task sequence scripts `Invoke-CMApplyDriverPackage.ps1` and `Invoke-CMDownloadBIOSPackage.ps1` are based on [Modern Driver Management](https://github.com/MSEndpointMgr/ModernDriverManagement) and [Modern BIOS Management](https://github.com/MSEndpointMgr/ModernBIOSManagement) by Nickolaj Andersen and Maurice Daly (MSEndpointMgr). Check their license before you reuse or redistribute these two files. The package build and the HP BIOS update logic are my own work.
