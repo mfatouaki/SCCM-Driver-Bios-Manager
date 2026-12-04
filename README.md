@@ -36,4 +36,4 @@ Start with `-WhatIf`. It reads HP and ConfigMgr data and writes only local logs.
 
 ## Credits
 
-The task sequence scripts `Invoke-CMApplyDriverPackage.ps1` and `Invoke-CMDownloadBIOSPackage.ps1` are based on [Modern Driver Management](https://github.com/MSEndpointMgr/ModernDriverManagement) and [Modern BIOS Management](https://github.com/MSEndpointMgr/ModernBIOSManagement) by Nickolaj Andersen and Maurice Daly (MSEndpointMgr). Check their license before you reuse or redistribute these two files. The package build and the HP BIOS update logic are my own work.
+The task sequence scripts `Invoke-CMApplyDriverPackage.ps1` and `Invoke-CMDownloadBIOSPackage.ps1` are based on [Modern Driver Management](https://github.com/MSEndpointMgr/ModernDriverManagement) and [Modern BIOS Management](https://github.com/MSEndpointMgr/ModernBIOSManagement) by Nickolaj Andersen and Maurice Daly (MSEndpointMgr). Both projects use the MIT License. See [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The package build and the HP BIOS update logic are my own work.
