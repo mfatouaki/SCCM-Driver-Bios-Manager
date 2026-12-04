@@ -1,7 +1,5 @@
 # Driver & BIOS Manager
 
-> **Status: under active development.** This project is not yet stable. Behavior and configuration may change between commits. Validate it in a test environment before any production use.
-
 PowerShell automation for driver and BIOS packages with Configuration Manager (SCCM).
 
 | Vendor | Status |
