@@ -1,5 +1,7 @@
 # Driver & BIOS Manager
 
+> **Work in progress.** I am still developing this tool and it is not stable yet. Things can change or break. Test it in a lab before any production use.
+
 PowerShell automation for driver and BIOS packages with Configuration Manager (SCCM).
 
 | Vendor | Status |
