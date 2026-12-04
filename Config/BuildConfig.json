@@ -1,0 +1,76 @@
+{
+  "SchemaVersion": 2,
+  "Platform": "Configuration Manager",
+  "TempPath": "D:\\Temp\\DriverBuild",
+  "PackagePath": "\\\\fileserver.example.local\\sources\\Drivers Packages\\W11",
+  "Logging": {
+    "Path": "Logs",
+    "RetentionDays": 30
+  },
+  "OS": [
+    "Windows 11 24H2"
+  ],
+  "Architecture": "x64",
+  "PackageType": "All",
+  "PackageRetention": {
+    "Enabled": false,
+    "RetainCount": 0,
+    "DeleteSourceFolderOnRemoval": true
+  },
+  "Timeouts": {
+    "HttpSeconds": 30,
+    "DownloadSeconds": 1800,
+    "CatalogSeconds": 180,
+    "ExtractionSeconds": 600,
+    "HttpAttempts": 3
+  },
+  "Providers": {
+    "HP": {
+      "Enabled": true,
+      "ModuleRoot": "Modules\\HP",
+      "ModuleVersion": "1.9.0",
+      "AllowedHosts": [
+        "hpia.hpcloud.hp.com",
+        "ftp.hp.com",
+        "ftp.ext.hp.com"
+      ],
+      "DriverCatalogUrl": "https://hpia.hpcloud.hp.com/downloads/driverpackcatalog/HPClientDriverPackCatalog.cab",
+      "ReferenceUrl": "https://hpia.hpcloud.hp.com/ref/"
+    },
+    "Dell": {
+      "Enabled": false,
+      "AllowedHosts": [
+        "downloads.dell.com",
+        "dl.dell.com"
+      ],
+      "DriverCatalogUrl": "https://downloads.dell.com/catalog/DriverPackCatalog.cab",
+      "BIOSIndexUrl": "https://downloads.dell.com/catalog/CatalogIndexPC.cab"
+    }
+  },
+  "ConfigMgr": {
+    "SiteServer": "cm01.example.local",
+    "SiteCode": "ABC",
+    "DistributionPointGroups": [
+      "DP Group - Example"
+    ],
+    "DistributionPoints": [],
+    "DistributionPriority": "Normal",
+    "OperationTimeoutSeconds": 20,
+    "DistributionTimeoutMinutes": 15,
+    "PollSeconds": 15,
+    "ConsoleFolders": {
+      "Drivers": "Packages\\Drivers & BIOS",
+      "BIOS": "Packages\\Drivers & BIOS"
+    }
+  },
+  "Models": [
+    {
+      "Enabled": true,
+      "OEM": "HP",
+      "Model": "HP EliteBook 640 14 inch G11 Notebook PC",
+      "PlatformIds": [
+        "8C86"
+      ]
+    }
+  ]
+}
