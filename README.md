@@ -19,7 +19,7 @@ Intune is not supported yet.
 
 - Windows PowerShell 5.1, 64-bit
 - ConfigMgr console and admin rights for the build
-- HP Client Management Script Library (HPCMSL) 1.9.0. Install it from the PowerShell Gallery into `Modules/HP` (this folder is not in the repo).
+- HP Client Management Script Library (HPCMSL) 1.9.0. Install it with `.\Scripts\Install-HPModules.ps1`, which downloads it from the PowerShell Gallery into `Modules/HP`. HP's license does not allow redistribution, so it is not in this repo.
 
 ## Configure
 
